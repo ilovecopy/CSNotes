@@ -130,7 +130,7 @@ export default defineUserConfig({
           text: '第三章 设计模式',
           children: ['/java/0301.md', '/java/0302.md', '/java/0303.md', '/java/0304.md'],
         },
-        { text: '第四章 异常', children: ['/java/0401.md', '/java/0402.md'] },
+        { text: '第四章 异常', children: ['/java/0401.md'] },
         { text: '第五章 并发', children: ['/java/0501.md', '/java/0502.md', '/java/0503.md'] },
         {
           text: '第六章 JVM',
